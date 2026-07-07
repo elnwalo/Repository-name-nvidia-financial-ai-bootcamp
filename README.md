@@ -27,10 +27,53 @@ My goal is not simply to learn AI, but to become capable of designing, building,
 
 ---
 
-## Current Status
+# Current Progress
 
-**Day 1 Complete ✅**
+## Day 1 ✅ — How AI Understands Meaning
 
-Current Topic:
+### Concepts Learned
+- Why AI represents language numerically
+- Tokenization
+- Embeddings
+- High-dimensional vector spaces
+- Semantic similarity
+- Vector databases
+- Retrieval-Augmented Generation (RAG)
 
-- How AI Understands Meaning
+### Key Takeaway
+Modern AI understands language by converting text into numerical vector representations (embeddings), allowing mathematical operations to capture semantic meaning rather than relying solely on exact word matching.
+
+---
+
+## Day 2 ✅ — Self-Attention: The Heart of Modern Transformers
+
+### Concepts Learned
+- Limitations of Recurrent Neural Networks (RNNs)
+- Vanishing Gradient Problem
+- Long-Range Dependencies
+- Transformer Architecture
+- Self-Attention
+- Query, Key, and Value (QKV)
+- Parallel Processing
+- Why GPUs excel at Transformer workloads
+
+### Key Takeaway
+Self-attention enables every token in a sequence to examine every other token simultaneously, allowing Large Language Models to better understand context while leveraging massive parallel computation on GPUs.
+
+---
+
+## Skills Acquired
+
+- Explain the difference between Tokens and Embeddings
+- Explain why Transformers replaced RNNs
+- Explain Self-Attention to both technical and non-technical audiences
+- Understand the intuition behind Query, Key, and Value
+- Understand why GPUs are fundamental to modern AI
+
+---
+
+## Questions for Day 3
+
+- How can the same word have different meanings depending on context?
+- How do contextual embeddings work?
+- How does ChatGPT understand the word "bank" differently in different sentences?
