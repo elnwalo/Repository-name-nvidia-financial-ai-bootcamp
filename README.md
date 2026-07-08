@@ -77,3 +77,11 @@ Self-attention enables every token in a sequence to examine every other token si
 - How can the same word have different meanings depending on context?
 - How do contextual embeddings work?
 - How does ChatGPT understand the word "bank" differently in different sentences?
+
+## Day 4 ✅ Inside the Transformer
+
+## Financial Services Perspective
+
+Understanding the internal architecture of transformers enables Financial Services organizations to build faster, more accurate AI systems for fraud detection, loan processing, regulatory compliance, customer support, financial document analysis, and portfolio risk assessment.
+
+Because transformer workloads are dominated by matrix multiplication, NVIDIA GPUs significantly accelerate both training and inference, enabling banks to process larger volumes of data with lower latency and higher throughput.
