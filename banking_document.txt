@@ -1,0 +1,13 @@
+Customer Name: John Doe
+
+Loan Application Summary:
+
+John Doe applied for a $450,000 mortgage loan. The applicant has maintained stable employment for six years and has a credit score of 742. The applicant missed two credit card payments in the past twelve months but has no history of mortgage default.
+
+Risk Notes:
+
+The underwriting team should review the debt-to-income ratio, employment verification, credit history, and recent payment behavior. Additional attention should be given to any signs of fraud, income inconsistency, or unusual account activity.
+
+Compliance Notes:
+
+This application must be reviewed according to internal lending policy, Know Your Customer requirements, Anti-Money Laundering procedures, and applicable consumer finance regulations.
