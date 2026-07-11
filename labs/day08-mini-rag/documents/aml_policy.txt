@@ -1,0 +1,9 @@
+Know Your Customer procedures require identity verification and risk
+classification before account activation.
+
+Anti-Money Laundering monitoring must identify unusual transaction patterns,
+rapid movement of funds, structuring behavior, and activity inconsistent with
+the customer's known profile.
+
+Suspicious activity must be investigated and escalated according to the
+institution's compliance procedures.

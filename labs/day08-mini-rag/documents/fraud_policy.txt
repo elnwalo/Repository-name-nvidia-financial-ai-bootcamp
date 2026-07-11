@@ -1,0 +1,9 @@
+Potentially fraudulent transactions must be reviewed using transaction amount,
+merchant category, geographic location, device identity, customer history,
+velocity, and recent account changes.
+
+Transactions originating from an unusual country shortly after an address,
+password, or device change require enhanced review.
+
+High-risk cases must be escalated to the fraud operations team before a final
+decision is made.
