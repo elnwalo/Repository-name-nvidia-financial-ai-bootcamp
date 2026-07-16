@@ -1,0 +1,10 @@
+artifact_location: file:///Users/moussanwalarikam/nvidia-financial-ai-bootcamp/labs/day13-mlops/mlruns/0/models/m-37b9575112b94cc6a59bccfe24b8fe15/artifacts
+creation_timestamp: 1784194591601
+experiment_id: '0'
+last_updated_timestamp: 1784194594066
+model_id: m-37b9575112b94cc6a59bccfe24b8fe15
+model_type: null
+name: iris-model
+source_run_id: 43da333db8bc44c08771087c4575613e
+status: 2
+status_message: null

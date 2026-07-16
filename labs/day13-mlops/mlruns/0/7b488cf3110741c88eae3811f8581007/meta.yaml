@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/moussanwalarikam/nvidia-financial-ai-bootcamp/labs/day13-mlops/mlruns/0/7b488cf3110741c88eae3811f8581007/artifacts
+end_time: 1784195013092
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 7b488cf3110741c88eae3811f8581007
+run_name: polite-hare-824
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784195010575
+status: 3
+tags: []
+user_id: moussanwalarikam
