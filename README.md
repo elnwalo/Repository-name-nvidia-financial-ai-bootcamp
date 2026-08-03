@@ -1,4 +1,4 @@
-# NVIDIA Financial AI Solutions Architect Bootcamp
+# AI Solutions Architect Bootcamp
 
 ## Mission
 
